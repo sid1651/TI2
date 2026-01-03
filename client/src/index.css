@@ -1,0 +1,239 @@
+/* ---------- Global ---------- */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #000000;
+  margin: 0;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Smooth default transitions */
+* {
+  transition: all 0.25s ease;
+}
+
+.loading-text {
+  font-size: 16px;
+  color: #aaa;
+}
+
+/* ---------- Dashboard ---------- */
+.dashboard-container {
+  max-width: 900px;
+  width: 100%;
+  padding: 24px;
+}
+
+/* Section spacing */
+.create-issue-section {
+  margin-bottom: 32px;
+}
+
+/* Cards spacing */
+.issue-list > * {
+  margin-bottom: 14px;
+}
+
+.dashboard-title {
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- Create Issue ---------- */
+.create-issue-section {
+  background: #111111;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  border: 1px solid #222;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+}
+
+.create-issue-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.9);
+}
+
+/* ---------- Issue List ---------- */
+.issue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Better spacing for text blocks */
+p, li {
+  margin-bottom: 10px;
+}
+
+input,
+textarea,
+select,
+button {
+  margin-top: 8px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #0f0f0f;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1a1a1a;
+}
+/* ---------- Issue Detail Page ---------- */
+.issue-detail-container {
+  max-width: 900px;
+  width: 100%;
+  background: #0d0d0d;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85);
+}
+
+/* Header */
+.issue-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.issue-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.issue-status {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Actions */
+.issue-actions {
+  margin-bottom: 28px;
+}
+
+/* Sections */
+.issue-section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: 500;
+  border-bottom: 1px solid #222;
+  padding-bottom: 6px;
+}
+
+/* Messages */
+.message-box {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 14px;
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.message-box p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.message-box b {
+  color: #4da3ff;
+}
+
+/* Audit */
+.audit-box {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.audit-box li {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 6px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .issue-detail-container {
+    padding: 18px;
+  }
+
+  .issue-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .issue-detail-container {
+    padding: 14px;
+  }
+
+  .issue-title {
+    font-size: 18px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .dashboard-container {
+    padding: 14px;
+    border-radius: 8px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    width: 100%;
+  }
+}
